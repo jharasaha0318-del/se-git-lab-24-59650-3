@@ -1,0 +1,13 @@
+Card ID: T-01
+Title: Create Camp Details
+
+User Story:
+As a Camp Organizer, I want to create camp details
+so that donors can know the camp date, time and location.
+
+Acceptance Criteria:
+1. Enter camp name.
+2. Enter camp date and time.
+3. Enter camp location.
+4. Save camp information.
+5. Display camp details.
