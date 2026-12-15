@@ -1,16 +1,15 @@
-\# Changelog
 
+# Changelog
 
+## Initial Setup
 
-\## Initial Setup
+- Created project documentation.
+- Initialized Git repository.
 
-\- Created project documentation.
+## T-01
 
-\- Initialized Git repository.
+- Added camp details documentation.
 
+## T-02
 
-
-\## T-01
-
-\- Added camp details documentation.
-
+- Added walk-in donor recording documentation.
