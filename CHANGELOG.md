@@ -8,3 +8,9 @@
 
 \- Initialized Git repository.
 
+
+
+\## T-01
+
+\- Added camp details documentation.
+
