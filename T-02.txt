@@ -1,0 +1,13 @@
+Card ID: T-02
+Title: Record Walk-in Donors
+
+User Story:
+As a Camp Organizer, I want to record walk-in donor information
+so that they can be included in donor records.
+
+Acceptance Criteria:
+1. Enter donor name.
+2. Enter contact information.
+3. Enter donor details.
+4. Submit donor information.
+5. Save and display donor record.
